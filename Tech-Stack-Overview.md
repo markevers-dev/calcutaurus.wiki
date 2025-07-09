@@ -1,5 +1,3 @@
-# Tech Stack Overview
-
 Welcome to the official documentation for this application. This page provides an overview of the technologies used throughout the project, highlighting the tools that power the frontend, desktop integration, styling, and animations.
 
 ## Core Stack
